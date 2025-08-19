@@ -1,0 +1,8 @@
+.env
+.ddev
+.idea
+db
+vendor
+composer.lock
+
+
